@@ -1,0 +1,18 @@
+{
+  "name": "drowsy",
+  "version": "1.0.0",
+  "description": "Minecraft server auto-launcher utility",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test:client": "node test_client.js",
+    "start:dummy": "node dummy_mc_server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "minecraft-protocol": "^1.47.0"
+  }
+}

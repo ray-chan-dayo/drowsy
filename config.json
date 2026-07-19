@@ -1,0 +1,8 @@
+{
+  "port": 25565,
+  "motd": "§6Drowsy§r - サーバーは停止しています。接続して起動します。",
+  "kickMessage": "サーバーは起動中です。1-2分後に再度接続してください。",
+  "startCommand": "node",
+  "startArgs": ["dummy_mc_server.js"],
+  "serverDir": "."
+}
